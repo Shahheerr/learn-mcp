@@ -1,0 +1,2 @@
+# No secrets are required for Step 01.
+# Copy this file to .dev.vars if you add local secrets later (never commit .dev.vars).
