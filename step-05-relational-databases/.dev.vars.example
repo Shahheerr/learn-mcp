@@ -1,0 +1,7 @@
+# Local secrets only. Never commit .dev.vars or connection strings.
+BETTER_AUTH_SECRET=REPLACE_WITH_RANDOM_32_BYTE_SECRET
+BETTER_AUTH_URL=http://localhost:8787
+DATABASE_URL=REPLACE_WITH_DEV_BRANCH_URL
+# Optional direct owner URL for migrations; blank defaults to DATABASE_URL.
+DATABASE_MIGRATION_URL=
+TEST_DATABASE_URL=REPLACE_WITH_TEST_BRANCH_URL
